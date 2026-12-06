@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://paguiretechnologies.com/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/og-image.png</image:loc>
+      <image:title>PaGuire Technologies LLC Forensic Financial and AI Software Studio</image:title>
+      <image:caption>PaGuire Technologies LLC in Chicago showcasing Thrive Financial, Modus AI, and privacy-first software products.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/thrive_financial_screen.webp</image:loc>
+      <image:title>Thrive Financial Forensic Financial Discovery Dashboard</image:title>
+      <image:caption>Local-first forensic financial analysis and asset tracing dashboard by PaGuire Technologies LLC.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/modus_ai_screen.webp</image:loc>
+      <image:title>Modus AI Spatial Interior Design iOS Application</image:title>
+      <image:caption>Geometry-preserving spatial AI interior and exterior design studio on iOS.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/thrive_incident_logger_screen.webp</image:loc>
+      <image:title>Thrive Incident Logger Encrypted iOS Audit Timeline</image:title>
+      <image:caption>Privacy-first encrypted iOS evidence and incident timeline logger with tamper-evident edit history.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/nexora_screen.webp</image:loc>
+      <image:title>Nexora Precision Vector Engineering Workspace</image:title>
+      <image:caption>Browser-native vector canvas for technical architectures, sequence diagrams, and scaled floorplans.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/tron_engaged_screen.webp</image:loc>
+      <image:title>Tron Engaged 3D WebXR Arena</image:title>
+      <image:caption>Interactive 3D WebXR disc and light-cycle arena playable in browsers and VR headsets.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://paguiretechnologies.com/assets/brand/christopher_profile.webp</image:loc>
+      <image:title>Christopher R. McGuire, Founder of PaGuire Technologies LLC</image:title>
+      <image:caption>Executive portrait of Christopher R. McGuire, Founder and Principal Software Architect in Chicago, Illinois.</image:caption>
+    </image:image>
+  </url>
+</urlset>

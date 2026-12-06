@@ -1,0 +1,26 @@
+# PaGuire Technologies LLC
+
+> Independent Chicago software holding company and product studio founded by Christopher R. McGuire, building privacy-first AI and local-first forensic financial software.
+
+- Website: https://paguiretechnologies.com/
+- Headquarters: Chicago, Illinois, USA
+- Founder & Principal Software Architect: Christopher R. McGuire (https://paguire.com)
+- Direct Inquiries: inquiries@paguiretechnologies.com
+
+## Flagship Platform
+
+- [Thrive Financial](https://thrivefinancial.app): Local-first forensic financial analysis and asset tracing web application for divorce attorneys, forensic accountants, and self-directed litigants. Uses browser-resident IndexedDB custody, SHA-256 tamper-evident .thrive case files, AES-256-GCM authenticated backup encryption, and AI document parsing across bank statements, credit cards, tax returns, financial affidavits, court orders, Cash App logs, and business ledgers.
+
+## Studio Product Portfolio
+
+- [Modus AI](https://apps.apple.com/us/app/modus-ai-interior-design-app/id6757023994): Spatial AI interior and exterior design iOS application that preserves room geometry and locks existing furniture while testing real-world paint palettes. Overview: https://paguire.com/projects/modus-ai/
+- [Thrive Incident Logger](https://apps.apple.com/us/app/incidentlog/id6756827780): Privacy-first encrypted iOS evidence and incident timeline logger with immutable edit history and court-ready PDF, CSV, and attorney-packet export.
+- [Nexora](https://nexora.paguire.com): Browser-native precision vector engineering canvas for system topologies, cloud ERDs, sequence diagrams, and scaled US imperial and metric floorplans.
+- [Tron Engaged](https://tronengaged.paguire.com/): Real-time 3D WebGL and WebXR disc and light-cycle arena playable in desktop browsers and first-person VR headsets.
+
+## Engineering Philosophy & Pedigree
+
+- Local-first data sovereignty with cryptographic verification and zero mandatory multi-tenant cloud warehousing of sensitive personal or legal records.
+- Institutional engineering leadership across Chicago financial and wealth-tech firms: Citadel, Mesirow Financial, Savant Wealth Management, Akuna Capital, and SpiderRock.
+- Education: Purdue University, B.S. in Computer and Electrical Engineering.
+- Select enterprise advisory engagements for institutional wealth platforms, legal technology architecture, design systems, and applied AI workflows.

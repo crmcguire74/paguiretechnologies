@@ -1,0 +1,8 @@
+{
+  "name": "PaGuire Technologies LLC",
+  "description": "Independent Chicago software studio led by Christopher R. McGuire, building Thrive Financial, Modus AI, and privacy-first AI products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
